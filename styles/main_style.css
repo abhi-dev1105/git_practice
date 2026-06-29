@@ -3,6 +3,12 @@ body{
    color: maroon;
 }
 
+
 li{
    color: green;
+}
+footer{
+   color: gray;
+   font-size: small;
+
 }
